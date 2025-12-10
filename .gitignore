@@ -1,0 +1,10 @@
+# Secrets
+backend/.env
+
+# Python
+backend/__pycache__/
+*.pyc
+
+# System
+.DS_Store
+Thumbs.db
